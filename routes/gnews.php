@@ -17,7 +17,6 @@ Route::middleware(['web', 'auth', 'locked', 'system_lock', 'two_factor', 'role']
 
     // Settings
     Route::get('/settings/gnews', [SettingsController::class, 'index'])->name('settings.gnews');
-    Route::post('/settings/gnews/save', [GNewsController::class, 'saveSettings'])->name('settings.gnews.save');
     Route::post('/settings/gnews/test', [SettingsController::class, 'test'])->name('settings.gnews.test');
 
     // API endpoints (shared by raw and production views)
