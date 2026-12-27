@@ -2,7 +2,7 @@
 
 The connection to GNews, the outside service that gives us news stories.
 
-- `gnews.io`: the service's own address; only this package sends requests to it.
+- `https://gnews.io/api/v4/`: the address its requests go to; only this package sends them.
 
 ## How to call it
 
