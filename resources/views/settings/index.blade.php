@@ -35,7 +35,7 @@
 
                 {{-- Masked display (when key exists and not editing) --}}
                 <div id="gnews-masked" class="{{ $apiKey ? '' : 'hidden' }}">
-                    <input type="password" value="{{ $apiKey }}" disabled
+                    <input type="text" value="{{ $apiKey }}" disabled
                         class="w-full px-3 py-2 border border-gray-200 rounded-lg text-sm bg-gray-50 text-gray-500 mb-2">
                 </div>
 

@@ -85,8 +85,8 @@ document.addEventListener('DOMContentLoaded', function() {
         .then(data => {
             if (data.success) {
                 hasKey = true;
-                // Update the masked field with new value
-                masked.querySelector('input').value = data.api_key || key;
+                // Only the masked key ever reaches this page.
+                masked.querySelector('input').value = data.masked_key;
                 showViewMode();
                 showResult(true, data.message || 'API key saved.');
             } else {
