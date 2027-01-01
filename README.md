@@ -8,7 +8,7 @@ Searches the GNews news service and returns every story in one fixed set of fiel
 - Package slug: `gnews`
 - Composer name: `hexawebsystems/laravel-hexa-package-gnews`
 - PHP namespace: `hexa_package_gnews`
-- Version: `2.1.0`
+- Version: `2.1.1`
 - Installed on: Publish
 
 ## Required packages and tools
